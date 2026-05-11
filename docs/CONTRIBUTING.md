@@ -22,7 +22,7 @@ latest commit in the tree-sitter-rego project.
 
 The language server features in this extension are provided by [Regal](https://github.com/styrainc/regal), and new
 features and fixes should be submitted to that project directly. See the Regal docs on
-[contributing](https://github.com/StyraInc/regal/blob/main/docs/CONTRIBUTING.md) for how to get started!
+[contributing](https://github.com/StyraOSS/regal/blob/main/docs/CONTRIBUTING.md) for how to get started!
 
 ## Community
 

@@ -101,7 +101,7 @@ See the docs on [contributing](docs/CONTRIBUTING.md) if you're interested in hac
 ## Credits
 
 - Tree-sitter grammar provided by the [tree-sitter-rego](https://github.com/FallenAngel97/tree-sitter-rego) project
-- Language server for Rego provided by [Regal](https://github.com/StyraInc/regal)
+- Language server for Rego provided by [Regal](https://github.com/StyraOSS/regal)
 
 ## Community
 
